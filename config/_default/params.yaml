@@ -3,9 +3,9 @@ hugoblox:
   identity:
     name: Mathilde Tissot
     type: person
-    tagline: PhD student | Cancer biology and radiotherapy
+    tagline: PhD graduate | Cancer biology and radiotherapy
     description: |-
-      3rd-year PhD student in the PRISME lab (IP2I, Lyon).
+      PhD graduate from the PRISME lab (IP2I, Lyon).
       Focused on hadrontherapy and cell biology of head and neck cancers !
   theme:
     mode: default
